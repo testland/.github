@@ -6,6 +6,8 @@ Testland makes quality engineering tools for software teams.
 
 ## [testland/qa](https://github.com/testland/qa)
 
+[![Skillland score](https://skillland.io/badge/testland/qa)](https://skillland.io/skills/testland/qa)
+
 A Claude Code plugin marketplace of reviewed QA skills and agents. It covers test automation, API, performance, security, accessibility, mobile and manual testing. The skills also install into Cursor, Copilot, Gemini and other coding agents through [skills.sh](https://skills.sh/testland/qa).
 
 ```
